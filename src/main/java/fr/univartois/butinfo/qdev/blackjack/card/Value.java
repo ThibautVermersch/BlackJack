@@ -17,7 +17,7 @@ public enum Value {
 
     final private int numericalValue;
 
-    Value(int numericalValue){
+    private Value(int numericalValue){
         this.numericalValue=numericalValue;
     }
 

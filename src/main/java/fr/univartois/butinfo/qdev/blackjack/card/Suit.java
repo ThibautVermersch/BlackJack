@@ -9,7 +9,7 @@ public enum Suit {
 
     String symbol;
 
-    Suit(String symbol){
+    private Suit(String symbol){
         this.symbol=symbol;
     }
 

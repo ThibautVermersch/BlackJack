@@ -1,14 +1,14 @@
 package main.java.fr.univartois.butinfo.qdev.blackjack.card;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Collections;
 
 public class Deck {
 
     private Card card ;
     List<Card> deck = new ArrayList<>();
 
-    public Deck(){
-        deck.clear();
+    private Deck(){
     }
 
     public Deck create52CardsDeck(){
@@ -19,5 +19,17 @@ public class Deck {
             }
         }
         return d;
+    }
+
+    public void shuffle(){
+        Collections.shuffle(deck);
+    }
+
+    public void add(Card card){
+        deck.add(card);
+    }
+
+    public Card withdraw(){
+        return deck.removeLast() ;
     }
 }
