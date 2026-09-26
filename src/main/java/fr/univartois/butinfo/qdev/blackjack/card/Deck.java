@@ -11,7 +11,7 @@ public class Deck {
     private Deck(){
     }
 
-    public Deck create52CardsDeck(){
+    public static Deck create52CardsDeck(){
         Deck d = new Deck();
         for(Suit suite : Suit.values()){
             for(Value val : Value.values()){

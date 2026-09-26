@@ -3,7 +3,7 @@ package main.java.fr.univartois.butinfo.qdev.blackjack.card;
 
 public final class Card {
 
-    private boolean isFaceUp;
+    private boolean isFaceUp = true;
     private Value val;
     private Suit suit;
 
